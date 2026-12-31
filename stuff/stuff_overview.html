@@ -3,105 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Older free time projects and notes by Holger Dammertz: virtual texturing, Hammersley points on the hemisphere, NeoTextureEdit and a Blender import script.">
+<meta name="description" content="Old free time projects and notes by Holger Dammertz: a small game, a WebGL path tracer, virtual texturing, Hammersley points on the hemisphere and NeoTextureEdit.">
 <link rel="canonical" href="https://holger.dammertz.org/stuff/stuff_overview.html">
-<title>Stuff: older notes and projects - Holger Dammertz</title>
-<link href="/css/bootstrap.min.css" rel="stylesheet">
-<link href="/css/bootstrap-responsive.min.css" rel="stylesheet">
-<link href="/css/stuff_style.css" rel="stylesheet">
+<title>Old projects and notes - Holger Dammertz</title>
+<link rel="stylesheet" href="../css/homepage_style.css">
+<link rel="shortcut icon" href="../favicon.ico">
 </head>
-<body data-spy="scroll" data-target=".stuff-sidebar">
+<body>
+<div class="middle" style="margin: auto;">
 
-  <div class="navbar navbar-fixed-top">
-    <div class="navbar-inner">
-      <a class="brand" href="/index.html">&nbsp;Holger Dammertz</a>
-      <ul class="nav">
-        <li class="active"><a href="#">Stuff</a></li>
-      </ul>
-    </div>
-  </div>
+<p><a href="../index.html">Holger Dammertz</a></p>
 
-  <!-- some space before the content starts -->
-  <header>
-    <div class="container">
-      <h1>&nbsp;</h1>
-    </div>
-  </header>
+<h2>Old projects and notes</h2>
 
-<header>
-  <div class="container">
-    <h1>&nbsp;</h1>
-    <h1>Stuff</h1>
-    <p class="lead">A collection of stuff that I did in my free time and found the time to put into the internet.</p>
-  </div>
-</header>
+<p>Things I made in my free time over the years, kept here for the record. Most of them are no longer maintained.</p>
 
-<div class="container">
+<ul>
+  <li><a href="experiments/webGLPathTracer/pathTracer.html">Triangle based path tracer</a> (2017): rendering a small scene in the browser with WebGL2</li>
+  <li><a href="https://github.com/NeoSpark314/blenderNel3dImport">Nel3D import for Blender</a> (2012-2013): a script to import native Nel3D objects</li>
+  <li><a href="notes_HammersleyOnHemisphere.html">Hammersley points on the hemisphere</a> (2012): notes on quickly creating directions on the hemisphere in a shader</li>
+  <li><a href="notes_VirtualTexturing.html">Sparse virtual texturing</a> (2012): notes on my demo implementation in OpenGL</li>
+  <li><a href="https://neotextureedit.sourceforge.net/">NeoTextureEdit</a> (2010-2012): an open source procedural texture editor written in Java (<a href="https://sourceforge.net/projects/neotextureedit/">download</a>)</li>
+  <li><a href="https://mystictri.blogspot.com/2010/05/gem-square.html">Gem Square</a> (2010-2012): a match 3 game for Android (only the blog post is left)</li>
+  <li><a href="webgames/pushdown/index.html">Push Down!</a> (2010): a puzzle game for Android, playable in the browser since 2025</li>
+</ul>
 
-  <div class="row">
+<p>See also my old <a href="https://mystictri.blogspot.com/">blog</a> (2010-2012).</p>
 
-    <div class="span3 stuff-sidebar">
-    Content
-      <ul class="nav nav-list">
-        <li><a href="#sec-RealTimeGraphics"><i class="icon-chevron-right"></i> Real Time Graphics</a></li>
-        <li><a href="#sec-NeoTextureEdit"><i class="icon-chevron-right"></i> Procedural Texture Editor</a></li>
-        <li><a href="#sec-Utilities"><i class="icon-chevron-right"></i> Utilities</a></li>
-      </ul>
-    </div>
-
-    <div class="span9">
-      <section id="sec-RealTimeGraphics">
-        <div class="page-header">
-          <h1>Real Time Graphics</h1>
-        </div>
-          <p>
-            <a href="notes_VirtualTexturing.html">Notes on my virtual texturing implementation</a> (October 2012)
-          </p>
-          <p>
-            <a href="notes_HammersleyOnHemisphere.html">Thoughts on quickly creating directions on the hemisphere in a shader</a> (November 2012)
-          </p>
-      </section>
-
-
-      <section id="sec-Utilities">
-        <div class="page-header">
-          <h1>Utilities</h1>
-        </div>
-          <p>
-            A work in progress conversion script to import native Nel3D objects into Blender. The code is hosted on <a
-              href="https://github.com/NeoSpark314/blenderNel3dImport">GitHub</a> (2012-2013, archived).
-          </p>
-      </section>
-
-      <section id="sec-NeoTextureEdit">
-        <div class="page-header">
-          <h1>NeoTextureEdit</h1>
-        </div>
-          My open source procedural texture editor with a node based UI. The official <a href="https://neotextureedit.sourceforge.net/">homepage</a> contains
-          more information. The software can be downloaded directly from <a href="https://sourceforge.net/projects/neotextureedit/">sourceforge</a> (2010-2012, last release 0.6.4 in November 2012).
-      </section>
-
-    </div>
-
-  </div>
 </div>
-
-
-   <footer class="footer">
-      <div class="container">
-        <p class="pull-right"><a href="#">Back to top</a></p>
-        <p>Written by <a href="https://holger.dammertz.org/">Holger Dammertz</a></p>
-        <p>This document is licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
-           This page uses <a href="https://getbootstrap.com/2.3.2/">Bootstrap</a>.</p>
-         <ul class="footer-links">
-          <li><a href="https://holger.dammertz.org/">My HomePage</a></li>
-          <li><a href="https://mystictri.blogspot.com/">My Blog</a></li>
-          <li><a href="https://twitter.com/NeoSpark314">My Twitter</a></li>
-        </ul>
-      </div>
-    </footer>
-
-     <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
-     <script src="/js/bootstrap.min.js"></script>
-  </body>
+</body>
 </html>
