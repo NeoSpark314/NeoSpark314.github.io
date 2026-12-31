@@ -1,4 +1,29 @@
-<!--#include virtual="stuff/stuff_header_inc.html" VAL1="Stuff" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stuff</title>
+<link href="/css/bootstrap.min.css" rel="stylesheet">
+<link href="/css/bootstrap-responsive.min.css" rel="stylesheet">
+<link href="/css/stuff_style.css" rel="stylesheet">
+</head>
+<body data-spy="scroll" data-target=".stuff-sidebar">
+
+  <div class="navbar navbar-fixed-top">
+    <div class="navbar-inner">
+      <a class="brand" href="/index.html">&nbsp;Holger Dammertz</a>
+      <ul class="nav">
+        <li class="active"><a href="#">Stuff</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- some space before the content starts -->
+  <header>
+    <div class="container">
+      <h1>&nbsp;</h1>
+    </div>
+  </header>
 
 <header>
   <div class="container">
@@ -18,7 +43,6 @@
         <li><a href="#sec-RealTimeGraphics"><i class="icon-chevron-right"></i> Real Time Graphics</a></li>
         <li><a href="#sec-NeoTextureEdit"><i class="icon-chevron-right"></i> Procedural Texture Editor</a></li>
         <li><a href="#sec-Utilities"><i class="icon-chevron-right"></i> Utilities</a></li>
-        <li><a href="#sec-AndroidGames"><i class="icon-chevron-right"></i> Android Games</a></li>
       </ul>
     </div>
 
@@ -33,9 +57,6 @@
           <p>
             <a href="notes_HammersleyOnHemisphere.html">Thoughts on quickly creating directions on the hemisphere in a shader</a>
           </p>
-
-          <h2>Very old stuff</h2>
-          <a href="">Simple Reflective Shadow Maps experiments</a> <a href="">Tetrahedral Mass Spring Simulation</a>
       </section>
 
 
@@ -44,7 +65,7 @@
           <h1>Utilities</h1>
         </div>
           <p>
-            A work in progress conversion script to import native Nel3D objects into Blender . The code is hosted on <a
+            A work in progress conversion script to import native Nel3D objects into Blender. The code is hosted on <a
               href="https://github.com/NeoSpark314/blenderNel3dImport">GitHub</a>.
           </p>
       </section>
@@ -53,16 +74,8 @@
         <div class="page-header">
           <h1>NeoTextureEdit</h1>
         </div>
-          My open source procedural texture editor with a node based UI. The official <a href="http://neotextureedit.sourceforge.net/">homepage</a> contains
-          more information. The software can be downloaded directly from <a href="http://sourceforge.net/projects/neotextureedit/">sourceforge</a>.
-      </section>
-
-
-
-      <section id="sec-AndroidGames">
-        <div class="page-header">
-          <h1>Android Games</h1>
-        </div>
+          My open source procedural texture editor with a node based UI. The official <a href="https://neotextureedit.sourceforge.net/">homepage</a> contains
+          more information. The software can be downloaded directly from <a href="https://sourceforge.net/projects/neotextureedit/">sourceforge</a>.
       </section>
 
     </div>
@@ -71,4 +84,21 @@
 </div>
 
 
-<!--#include virtual="stuff/stuff_footer_inc.html" -->
+   <footer class="footer">
+      <div class="container">
+        <p class="pull-right"><a href="#">Back to top</a></p>
+        <p>Written by <a href="https://holger.dammertz.org/">Holger Dammertz</a></p>
+        <p>This document is licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+           This page uses <a href="https://getbootstrap.com/2.3.2/">Bootstrap</a>.</p>
+         <ul class="footer-links">
+          <li><a href="https://holger.dammertz.org/">My HomePage</a></li>
+          <li><a href="https://mystictri.blogspot.com/">My Blog</a></li>
+          <li><a href="https://twitter.com/NeoSpark314">My Twitter</a></li>
+        </ul>
+      </div>
+    </footer>
+
+     <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+     <script src="/js/bootstrap.min.js"></script>
+  </body>
+</html>
