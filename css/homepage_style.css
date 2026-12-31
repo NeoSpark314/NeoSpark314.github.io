@@ -81,3 +81,36 @@ a.image {
 		padding: 0px;
 	}
 }
+
+/* Notes pages */
+.notes h1 {
+	font-size: 2em;
+	font-weight: bold;
+	letter-spacing: 0px;
+}
+
+.notes pre, .notes math[display="block"] {
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+.notes iframe, .notes img {
+	max-width: 100%;
+	box-sizing: border-box;
+}
+
+.notes math {
+	font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", math;
+}
+
+.notes math[display="block"] {
+	margin: 0.6em 0;
+}
+
+.notes canvas {
+	margin-top: 8px;
+}
+
+.notes td, .notes mtd {
+	text-align: left;
+}
