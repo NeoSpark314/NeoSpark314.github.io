@@ -8,6 +8,10 @@
 	.doc-toc {
     	position:relative;
 	}
+	iframe { max-width: 100%; }
+	.input-prepend { white-space: normal; }
+	select.span4 { max-width: 140px; }
+	.MathJax_Display { overflow-x: auto; overflow-y: hidden; }
 }
 
 /* Stuff table */
